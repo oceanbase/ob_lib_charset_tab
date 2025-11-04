@@ -10,8 +10,8 @@
  * See the Mulan PubL v2 for more details.
  */
  
-#include "lib/charset/ob_ctype_hkscs_tab.h"
-#include "lib/charset/ob_template_helper.h"
+#include "ob_ctype_hkscs_tab.h"
+#include "ob_template_helper.h"
 
 unsigned char ctype_hkscs[257] = {
     0, /* For standard library */

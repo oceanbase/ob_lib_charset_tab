@@ -13,7 +13,7 @@
 #define UCA900_DATA_H
 
 #include "lib/charset/ob_ctype.h"
-#include "lib/charset/str_uca_type.h"
+#include "str_uca_type.h"
 
 #define OB_UCA_900_CE_SIZE 3
 const uint16 CASE_FIRST_UPPER_MASK= 0x0100;

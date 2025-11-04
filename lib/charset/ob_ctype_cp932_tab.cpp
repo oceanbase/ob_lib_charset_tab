@@ -9,7 +9,7 @@
  * MERCHANTABILITY OR FIT FOR A PARTICULAR PURPOSE.
  * See the Mulan PubL v2 for more details.
  */
-#include "lib/charset/ob_ctype_cp932_tab.h"
+#include "ob_ctype_cp932_tab.h"
 unsigned char ctype_cp932[257] =
 {
   0,				/* For standard library */

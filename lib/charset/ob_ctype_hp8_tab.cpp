@@ -10,7 +10,7 @@
  * See the Mulan PubL v2 for more details.
  */
 
-#include "lib/charset/ob_ctype_hp8_tab.h"
+#include "ob_ctype_hp8_tab.h"
 
 unsigned char ctype_hp8_english_ci[] = {
 0x00,

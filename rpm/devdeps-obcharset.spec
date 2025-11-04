@@ -27,10 +27,10 @@ bash build.sh release
 cd build_release
 make -j ${CPU_CORES}
 
-mkdir -p $RPM_BUILD_ROOT/%{_prefix}/lib/charset
-mkdir -p $RPM_BUILD_ROOT/%{_prefix}/include/charset
-cp ./lib/libcharset_tables.a $RPM_BUILD_ROOT/%{_prefix}/lib/charset/
-cp ${ROOT_DIR}/lib/charset/*.h $RPM_BUILD_ROOT/%{_prefix}/include/charset
+mkdir -p $RPM_BUILD_ROOT/%{_prefix}/lib/obcharset
+mkdir -p $RPM_BUILD_ROOT/%{_prefix}/include/obcharset
+cp ./lib/libcharset_tables.a $RPM_BUILD_ROOT/%{_prefix}/lib/obcharset/
+cp ${ROOT_DIR}/lib/charset/*.h $RPM_BUILD_ROOT/%{_prefix}/include/obcharset
 
 # package infomation
 %files 

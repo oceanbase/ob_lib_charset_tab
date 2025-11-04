@@ -14,7 +14,7 @@
 #define OCEANBASE_LIB_OBMYSQL_OB_CTYPE_
 
 #include <stdint.h>
-#include "lib/charset/ob_mysql_global.h"
+#include "ob_mysql_global.h"
 
 #define ob_wc_t ulong
 

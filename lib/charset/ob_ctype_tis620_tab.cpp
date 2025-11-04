@@ -10,8 +10,8 @@
  * See the Mulan PubL v2 for more details.
  */
  
-#include "lib/charset/ob_ctype_tis620_tab.h"
-#include "lib/charset/ob_ctype_tis620.h"
+#include "ob_ctype_tis620_tab.h"
+#include "ob_ctype_tis620.h"
 
 const int t_ctype[][TOT_LEVELS] = {
     /*0x00*/ {0, 0, 0, 0, X},

@@ -11,7 +11,7 @@
  */
 
 
-#include "lib/charset/ob_ctype_gb2312_tab.h"
+#include "ob_ctype_gb2312_tab.h"
 
 unsigned char ctype_gb2312[257] = {
     0, /* For standard library */

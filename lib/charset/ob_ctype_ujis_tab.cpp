@@ -10,7 +10,7 @@
  * See the Mulan PubL v2 for more details.
  */
 
-#include "lib/charset/ob_ctype_ujis_tab.h"
+#include "ob_ctype_ujis_tab.h"
 
 unsigned char ctype_ujis[257] =
 {

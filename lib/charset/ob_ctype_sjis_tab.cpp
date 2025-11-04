@@ -9,7 +9,7 @@
  * MERCHANTABILITY OR FIT FOR A PARTICULAR PURPOSE.
  * See the Mulan PubL v2 for more details.
  */
-#include "lib/charset/ob_ctype_sjis_tab.h"
+#include "ob_ctype_sjis_tab.h"
 /*
  * This comment is parsed by configure to create ctype.c,
  * so don't change it unless you know what you are doing.

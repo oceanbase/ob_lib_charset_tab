@@ -10,7 +10,7 @@
  * See the Mulan PubL v2 for more details.
  */
 
-#include "lib/charset/ob_ctype_cp850_tab.h"
+#include "ob_ctype_cp850_tab.h"
 
 unsigned char ctype_cp850_general_ci[] = {
 0x00,

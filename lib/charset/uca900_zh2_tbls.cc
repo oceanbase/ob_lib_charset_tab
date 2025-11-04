@@ -9,7 +9,7 @@
  * MERCHANTABILITY OR FIT FOR A PARTICULAR PURPOSE.
  * See the Mulan PubL v2 for more details.
  */
-#include "lib/charset/ob_mysql_global.h"
+#include "ob_mysql_global.h"
 
 extern const int MIN_ZH2_HAN_PAGE = 0x34;
 extern const int MAX_ZH2_HAN_PAGE = 0x313;

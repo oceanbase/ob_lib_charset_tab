@@ -10,7 +10,7 @@
  * See the Mulan PubL v2 for more details.
  */
 
-#include "lib/charset/ob_ctype_swe7_tab.h"
+#include "ob_ctype_swe7_tab.h"
 
 unsigned char ctype_swe7_swedish_ci[] = {
 0x00,

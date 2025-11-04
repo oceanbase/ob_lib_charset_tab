@@ -9,7 +9,7 @@
  * MERCHANTABILITY OR FIT FOR A PARTICULAR PURPOSE.
  * See the Mulan PubL v2 for more details.
  */
- #include "lib/charset/ob_ctype_gbk_tab.h"
+ #include "ob_ctype_gbk_tab.h"
 unsigned char ctype_gbk[257] =
 {
   0,				/* For standard library */

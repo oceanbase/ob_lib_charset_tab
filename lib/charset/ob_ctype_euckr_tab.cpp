@@ -10,7 +10,7 @@
  * See the Mulan PubL v2 for more details.
  */
  
-#include "lib/charset/ob_ctype_euckr_tab.h"
+#include "ob_ctype_euckr_tab.h"
 
 
 unsigned char ctype_euc_kr[257] =
