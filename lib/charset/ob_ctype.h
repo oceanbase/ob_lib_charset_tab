@@ -13,9 +13,8 @@
 #ifndef OCEANBASE_LIB_OBMYSQL_OB_CTYPE_
 #define OCEANBASE_LIB_OBMYSQL_OB_CTYPE_
 
+#include <stdint.h>
 #include "lib/charset/ob_mysql_global.h"
-#include "lib/hash_func/wyhash.h"
-
 
 #define OB_UTF8MB4                 "utf8mb4"
 
