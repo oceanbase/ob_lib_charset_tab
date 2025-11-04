@@ -19,6 +19,7 @@ set(TAB_FILES
     charset/ob_ctype_swe7_tab.cpp
     charset/ob_ctype_tis620_tab.cpp
     charset/ob_ctype_ujis_tab.cpp
+    charset/ob_ctype_utf8_tab.cpp
 )
 
 # UCA900 码表文件
