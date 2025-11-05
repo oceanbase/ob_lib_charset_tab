@@ -13,7 +13,7 @@
 #ifndef CHARSET_CP932_TAB_H_
 #define CHARSET_CP932_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 extern unsigned char ctype_cp932[257];
 extern unsigned char to_lower_cp932[];
 extern unsigned char to_upper_cp932[];

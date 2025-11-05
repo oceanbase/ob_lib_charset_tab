@@ -13,7 +13,7 @@
 #ifndef CHARSET_DEC8_TAB_H_
 #define CHARSET_DEC8_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 extern unsigned char ctype_dec8_swedish_ci[];
 extern unsigned char to_lower_dec8_swedish_ci[];

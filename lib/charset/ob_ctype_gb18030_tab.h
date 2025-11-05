@@ -13,7 +13,7 @@
 #ifndef CHARSET_GB18030_TAB_H_
 #define CHARSET_GB18030_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 extern unsigned char ctype_gb18030[257];
 extern unsigned char to_lower_gb18030[];

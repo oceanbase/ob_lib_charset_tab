@@ -13,7 +13,7 @@
 #ifndef CHARSET_EUCKR_TAB_H_
 #define CHARSET_EUCKR_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 extern unsigned char ctype_euc_kr[257];
 extern unsigned char to_lower_euc_kr[];
 extern  unsigned char to_upper_euc_kr[];

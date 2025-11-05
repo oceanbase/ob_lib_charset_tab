@@ -10,7 +10,7 @@
  * See the Mulan PubL v2 for more details.
  */
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 /**
   The following PINYIN/STROKE Chinese character weight arrays are 

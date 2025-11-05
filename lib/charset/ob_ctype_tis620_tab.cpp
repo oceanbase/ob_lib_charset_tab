@@ -11,7 +11,6 @@
  */
  
 #include "ob_ctype_tis620_tab.h"
-#include "ob_ctype_tis620.h"
 
 const int t_ctype[][TOT_LEVELS] = {
     /*0x00*/ {0, 0, 0, 0, X},

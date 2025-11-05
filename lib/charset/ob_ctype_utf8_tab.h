@@ -12,8 +12,10 @@
 #ifndef OB_CTYPE_UTF8_TAB_H_
 #define OB_CTYPE_UTF8_TAB_H_
 
-#include "ob_ctype.h"
+#include "ob_ctype_tab.h"
 
+extern ObUnicaseInfo ob_unicase_default;
+extern ObUnicaseInfo ob_unicase_turkish;
 extern ObUnicaseInfo ob_unicase_unicode520;
 
 #endif

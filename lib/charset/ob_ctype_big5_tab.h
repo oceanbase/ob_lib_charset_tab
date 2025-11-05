@@ -14,7 +14,7 @@
 #define CHARSET_BIG5_TAB_H_
 
 #include <unordered_map>
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 using std::unordered_map;
 extern unsigned char ctype_big5[257];

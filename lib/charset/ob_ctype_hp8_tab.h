@@ -12,7 +12,7 @@
 #ifndef CHARSET_HP8_TAB_H_
 #define CHARSET_HP8_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 extern unsigned char ctype_hp8_english_ci[];
 extern unsigned char to_lower_hp8_english_ci[];

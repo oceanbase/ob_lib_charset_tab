@@ -13,7 +13,7 @@
 #ifndef CHARSET_HKSCS_TAB_H_
 #define CHARSET_HKSCS_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 #include <unordered_map>
 
 using std::unordered_map;

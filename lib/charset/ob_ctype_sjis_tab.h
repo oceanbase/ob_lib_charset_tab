@@ -13,7 +13,7 @@
 #ifndef CHARSET_SJIS_TAB_H_
 #define CHARSET_SJIS_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 extern unsigned char ctype_sjis[];
 extern unsigned char to_lower_sjis[];

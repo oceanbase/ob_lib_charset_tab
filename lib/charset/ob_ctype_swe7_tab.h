@@ -12,7 +12,7 @@
 #ifndef CHARSET_SWE7_TAB_H_
 #define CHARSET_SWE7_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 extern unsigned char ctype_swe7_swedish_ci[];
 extern unsigned char to_lower_swe7_swedish_ci[];

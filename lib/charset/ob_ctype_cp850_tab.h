@@ -12,7 +12,7 @@
 #ifndef CHARSET_CP850_TAB_H_
 #define CHARSET_CP850_TAB_H_
 
-#include "lib/charset/ob_ctype.h"
+#include "ob_ctype_tab.h"
 
 extern unsigned char ctype_cp850_general_ci[];
 extern unsigned char to_lower_cp850_general_ci[];
