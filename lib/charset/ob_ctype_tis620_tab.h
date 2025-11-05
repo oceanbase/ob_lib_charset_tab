@@ -184,24 +184,6 @@ enum l4_symbols { L4_BLANK = TOT_LEVELS, L4_MIN, L4_CAP, L4_EXT };
 
 enum level_symbols { L_UPRUPR = TOT_LEVELS, L_UPPER, L_MIDDLE, L_LOWER };
 
-#define _level 8
-#define _consnt 16
-#define _ldvowel 32
-#define _fllwvowel 64
-#define _uprvowel 128
-#define _lwrvowel 256
-#define _tone 512
-#define _diacrt1 1024
-#define _diacrt2 2048
-#define _combine 4096
-#define _stone 8192
-#define _tdig 16384
-#define M L_MIDDLE
-#define X L_MIDDLE
-//#define U L_UPPER
-#define L L_LOWER
-#define UU L_UPRUPR
-
 extern const int t_ctype[][TOT_LEVELS];
 extern unsigned char ctype_tis620[257];
 extern unsigned char to_lower_tis620[];

@@ -1,6 +1,6 @@
 #include "ob_ctype_utf8_tab.h"
 
-static unsigned char ctype_utf8mb4[]=
+unsigned char ctype_utf8mb4[]=
 {
     0,
    32, 32, 32, 32, 32, 32, 32, 32, 32, 40, 40, 40, 40, 40, 32, 32,
@@ -22,7 +22,7 @@ static unsigned char ctype_utf8mb4[]=
 };
 
 
-static uchar to_lower_utf8mb4[]=
+unsigned char to_lower_utf8mb4[]=
 {
     0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15,
    16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31,
@@ -43,7 +43,7 @@ static uchar to_lower_utf8mb4[]=
 };
 
 
-static uchar to_upper_utf8mb4[]=
+uchar to_upper_utf8mb4[]=
 {
     0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15,
    16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31,

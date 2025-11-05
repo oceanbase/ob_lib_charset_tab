@@ -14,7 +14,7 @@
 #define STR_UCA_TYPE_H
 
 #include <vector>
-
+#include "ob_ctype_tab.h"
 /*
   So far we have only Croatian collation needs to reorder Latin and
   Cyrillic group of characters. May add more in future.

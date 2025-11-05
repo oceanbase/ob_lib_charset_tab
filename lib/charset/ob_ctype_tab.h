@@ -10,8 +10,8 @@
  * See the Mulan PubL v2 for more details.
  */
 
-#ifndef OCEANBASE_LIB_OBMYSQL_OB_CTYPE_
-#define OCEANBASE_LIB_OBMYSQL_OB_CTYPE_
+#ifndef OCEANBASE_LIB_OBMYSQL_OB_CTYPE_TAB_H_
+#define OCEANBASE_LIB_OBMYSQL_OB_CTYPE_TAB_H_
 
 #include <stdint.h>
 #include "ob_mysql_global.h"

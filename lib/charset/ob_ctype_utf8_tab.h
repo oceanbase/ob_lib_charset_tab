@@ -17,5 +17,8 @@
 extern ObUnicaseInfo ob_unicase_default;
 extern ObUnicaseInfo ob_unicase_turkish;
 extern ObUnicaseInfo ob_unicase_unicode520;
+extern unsigned char ctype_utf8mb4[];
+extern unsigned char to_lower_utf8mb4[];
+extern unsigned char to_upper_utf8mb4[];
 
 #endif
