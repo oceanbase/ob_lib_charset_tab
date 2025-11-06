@@ -647,7 +647,7 @@ const static ObUnicaseInfoChar *ob_unicase_pages_turkish[256] = {
     nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr,
     nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, utf8_planeFF};
 
-ObUnicaseInfo ob_unicase_turkish = {0xFFFF, ob_unicase_pages_turkish};
+static ObUnicaseInfo ob_unicase_turkish = {0xFFFF, ob_unicase_pages_turkish};
 
 static uint16 uca_000data[]= { /* 0000 (4 weights per char) */
 0x0000,0x0000,0x0000,0x0000, 0x0000,0x0000,0x0000,0x0000,
@@ -18211,7 +18211,7 @@ static uint16 uca520pgE01[]= { /* E0100 (3 weights per char) */
 0xFBDC,0x81FF,0x0000  };
 
 
-uchar ob_uca_length[256] = {
+static uchar ob_uca_length[256] = {
 4,3,3,4,3,3,3,3,0,3,3,3,3,3,3,3,
 3,3,3,3,3,2,3,3,3,3,0,0,0,3,3,3,
 5,5,4,3,5,2,3,3,2,2,5,3,0,0,3,3,
@@ -18230,7 +18230,7 @@ uchar ob_uca_length[256] = {
 0,0,0,0,0,0,0,0,0,3,3,4,3,9,3,3
 };
 
-uint16 *ob_uca_weight[256] = {
+static uint16 *ob_uca_weight[256] = {
 uca_000data,uca_001data,uca_002data,uca_003data,
 uca_004data,uca_005data,uca_006data,uca_007data,
 NULL       ,uca_009data,uca_00Adata,uca_00Bdata,
@@ -18296,7 +18296,7 @@ NULL       ,NULL       ,NULL       ,NULL       ,
 NULL       ,uca_0F9data,uca_0FAdata,uca_0FBdata,
 uca_0FCdata,uca_0FDdata,uca_0FEdata,uca_0FFdata
 };
-uchar ob_uca520_length[4352] = {
+static uchar ob_uca520_length[4352] = {
 4,3,3,4,2,3,3,3,3,3,3,3,3,3,3,3,
 4,2,3,3,2,2,3,3,3,4,4,3,3,3,3,3,
 5,5,4,3,5,2,3,3,2,2,5,3,4,3,3,3,
@@ -18570,7 +18570,7 @@ uchar ob_uca520_length[4352] = {
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 };
-uint16 *ob_uca520_weight[4352] = {
+static uint16 *ob_uca520_weight[4352] = {
 uca520pg000,uca520pg001,uca520pg002,uca520pg003,
 uca520pg004,uca520pg005,uca520pg006,uca520pg007,
 uca520pg008,uca520pg009,uca520pg00A,uca520pg00B,
@@ -19660,7 +19660,7 @@ NULL       ,NULL       ,NULL       ,NULL       ,
 NULL       ,NULL       ,NULL       ,NULL       ,
 NULL       ,NULL       ,NULL       ,NULL       
 };
-ObUCAInfo ob_uca_v400 = {
+static ObUCAInfo ob_uca_v400 = {
     UCA_V400,
     0xFFFF,                                 
     ob_uca_length, ob_uca_weight, false, nullptr, 
@@ -19682,7 +19682,7 @@ ObUCAInfo ob_uca_v400 = {
     0,      
     0       
 };
-ObUCAInfo ob_uca_v520 = {
+static ObUCAInfo ob_uca_v520 = {
     UCA_V520,
     0x10FFFF, 
     ob_uca520_length,
